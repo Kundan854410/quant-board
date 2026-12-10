@@ -1,0 +1,36 @@
+{
+  "name": "quant-board",
+  "displayName": "QuantBoard",
+  "description": "Quantrinity's Infinite Collaborative Whiteboard",
+  "domain": "board.quantrinity.in",
+  "org": "quantrinitylab",
+  "repository": "https://github.com/quantrinitylab/quant-board",
+  "license": "MIT",
+  "upstream": {
+    "name": "excalidraw",
+    "repository": "https://github.com/excalidraw/excalidraw",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2020 Excalidraw",
+    "baseCommit": "02fbf77"
+  },
+  "ports": {
+    "web": 3022
+  },
+  "stack": {
+    "language": "TypeScript",
+    "framework": "React + Vite",
+    "packageManager": "pnpm",
+    "node": ">=22.13.0"
+  },
+  "entrypoints": {
+    "app": "excalidraw-app/index.html",
+    "manifest": "excalidraw-app/vite.config.mts"
+  },
+  "integrations": {
+    "quantId": "QUANTID_ISSUER",
+    "quantDrive": "QUANTDRIVE_URL",
+    "quantiAi": "QUANTI_AI_URL"
+  },
+  "envExample": ".env.quantrinity.example",
+  "notices": "NOTICES.txt"
+}
